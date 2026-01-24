@@ -1,2 +1,2 @@
-# Sistem-Manajemen-Buku
-Sebuah sistem yang dapat memanajemen buku di perpustakaan.
+# Sistem Inventaris Komponen Elektronika (SIM-KE)
+Sistem yang mampu mendata komponen mekatronika dengan akurat.
